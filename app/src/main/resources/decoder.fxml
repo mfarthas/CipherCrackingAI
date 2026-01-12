@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.AmbientLight?>
+<?import javafx.scene.ParallelCamera?>
+<?import javafx.scene.PerspectiveCamera?>
+<?import javafx.scene.PointLight?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="500.0" maxWidth="600.0" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="team11.decodas">
+   <children>
+      <BorderPane prefHeight="200.0" prefWidth="200.0" />
+      <ImageView fitHeight="511.0" fitWidth="600.0" layoutY="-3.0" opacity="0.96" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@computer-6613547_1280.jpg" />
+         </image>
+      </ImageView>
+      <TextField fx:id="param1" layoutX="106.0" layoutY="40.0" opacity="0.58" prefHeight="26.0" prefWidth="119.0" promptText="input size" style="-fx-background-color: #E7E2F9;" text="26" />
+      <Button fx:id="triga" layoutX="220.0" layoutY="309.0" mnemonicParsing="false" onAction="#decodeButtonAction" opacity="0.8" prefHeight="43.0" prefWidth="159.0" style="-fx-background-color: #E7E2F9;" text="Decipher">
+         <font>
+            <Font name="Apple Braille" size="28.0" />
+         </font></Button>
+      <Label layoutX="37.0" layoutY="44.0" text="input size" textFill="#e7e2f9">
+         <font>
+            <Font size="16.0" />
+         </font></Label>
+      <TextField fx:id="param2" layoutX="106.0" layoutY="78.0" opacity="0.58" prefHeight="26.0" prefWidth="119.0" promptText="hidden size" style="-fx-background-color: #E7E2F9;" text="128" />
+      <Label layoutX="25.0" layoutY="81.0" text="hidden size" textFill="#e7e2f9">
+         <font>
+            <Font size="16.0" />
+         </font></Label>
+      <TextField fx:id="param3" layoutX="54.0" layoutY="276.0" opacity="0.0" prefHeight="26.0" prefWidth="119.0" promptText="dropout" style="-fx-background-color: #E7E2F9;" text="0.2" />
+      <Label layoutX="13.0" layoutY="112.0" prefHeight="34.0" prefWidth="100.0" text="num of layers" textFill="#e7e2f9">
+         <font>
+            <Font size="16.0" />
+         </font></Label>
+      <TextField fx:id="param4" layoutX="106.0" layoutY="116.0" opacity="0.58" prefHeight="26.0" prefWidth="119.0" promptText="number of layers" style="-fx-background-color: #E7E2F9;" text="2" />
+      <Label layoutX="257.0" layoutY="220.0" text="Text input" textFill="#e7e2f9">
+         <font>
+            <Font size="19.0" />
+         </font></Label>
+      <TextField fx:id="decryptInput" layoutX="220.0" layoutY="244.0" opacity="0.71" style="-fx-background-color: #E7E2F9;" />
+      <AmbientLight color="CHARTREUSE" lightOn="true" />
+      <ParallelCamera />
+      <ParallelCamera />
+      <PerspectiveCamera />
+      <PointLight color="CHARTREUSE" lightOn="true" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#dbe0ff" height="94.0" layoutX="265.0" layoutY="45.0" stroke="TRANSPARENT" strokeType="INSIDE" width="294.0" />
+      <Label fx:id="decryptOutput" alignment="CENTER" layoutX="272.0" layoutY="44.0" prefHeight="94.0" prefWidth="275.0" text="The decrypted text will appear here" textAlignment="CENTER">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+   </children>
+</Pane>
